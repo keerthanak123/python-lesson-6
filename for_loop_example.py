@@ -13,7 +13,7 @@ def click_handler(x, y):
   # fastest speed
 
   my_turtle.pendown()
-  for i in range(4):
+  for i in range(8):
     my_turtle.forward(100)
     my_turtle.right(90)
   my_turtle.penup()
